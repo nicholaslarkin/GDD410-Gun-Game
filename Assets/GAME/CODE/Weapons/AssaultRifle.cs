@@ -38,7 +38,7 @@ public class AssaultRifle : Automatic
             _attackCooldownSet = false;
             currentAttackInterval = weaponData.attackInterval;
 
-            if (AmmoClip <= 0)
+            if (AmmoClip <= 0 && AmmoReserve > 0)
                 Reload();
         }
 
@@ -58,7 +58,7 @@ public class AssaultRifle : Automatic
         {
             _canShoot = true;
 
-            if (AmmoClip <= 0)
+            if (AmmoClip <= 0 && AmmoReserve > 0)
                 Reload();
         }
 
@@ -80,6 +80,10 @@ public class AssaultRifle : Automatic
         if (weaponData.attackInterval >= 0f && _attackCooldownSet)
             return;
 
+        if (AmmoClip <= 0)
+            return;
+
+
         base.Shot();
 
         _attackCooldownSet = true;
@@ -100,9 +104,10 @@ public class AssaultRifle : Automatic
             return;
 
         if (AmmoClip == weaponData.ammoClip)
-        {
             return;
-        }
+
+        if (AmmoReserve <= 0)
+            return;
 
         AudioManager.Instance.PlaySFX("Shotgun_Pump", 0.7f);
         weaponAnim.SetBool("isReloading", true);

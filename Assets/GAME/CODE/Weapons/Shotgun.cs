@@ -38,7 +38,7 @@ public class Shotgun : NonAutomatic
             _attackCooldownSet = false;
             currentAttackInterval = weaponData.attackInterval;
 
-            if (AmmoClip <= 0)
+            if (AmmoClip <= 0 && AmmoReserve > 0)
                 Reload();
         }
 
@@ -67,7 +67,7 @@ public class Shotgun : NonAutomatic
         {
             _canShoot = true;
 
-            if (AmmoClip <= 0)
+            if (AmmoClip <= 0 && AmmoReserve > 0)
                 Reload();
         }
 
@@ -87,6 +87,9 @@ public class Shotgun : NonAutomatic
             return;
 
         if (weaponData.attackInterval >= 0f && _attackCooldownSet)
+            return;
+
+        if (AmmoClip <= 0)
             return;
 
         base.Shot();
@@ -109,6 +112,9 @@ public class Shotgun : NonAutomatic
         int missingAmmo = weaponData.ammoClip - AmmoClip;
 
         if (missingAmmo <= 0)
+            return;
+
+        if (AmmoReserve <= 0)
             return;
 
         AudioManager.Instance.PlaySFX("Shotgun_Reload", 0.7f);
