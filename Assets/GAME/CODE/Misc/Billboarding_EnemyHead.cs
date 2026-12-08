@@ -13,8 +13,8 @@ public class Billboarding_EnemyHead : MonoBehaviour
 
     private void Update()
     {
-        if (enemy.state == GruntStates.Death)
-            this.enabled = false;
+        /*if (enemy.state == GruntStates.Death)
+            this.enabled = false;*/
 
         transform.LookAt(camera);
         transform.rotation = Quaternion.Euler(transform.rotation.eulerAngles.x, transform.rotation.eulerAngles.y, 0);
