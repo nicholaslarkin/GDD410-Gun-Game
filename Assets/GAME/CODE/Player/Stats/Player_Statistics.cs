@@ -72,6 +72,16 @@ public class Player_Statistics : ActorStatistics
                 Weapon current = CurrentWeapon;
 
                 if (current != null)
+                {
+                    if (current.WeaponType == WeaponTypes.Pistol)
+                        quantityAmount = 8;
+                    if (current.WeaponType == WeaponTypes.Shotgun)
+                        quantityAmount = 6;
+                    if (current.WeaponType == WeaponTypes.AssaultRifle)
+                        quantityAmount = 40;
+                    if (current.WeaponType == WeaponTypes.Knife)
+                        quantityAmount = 0;
+                }
                     current.AddReserveAmmo(quantityAmount);
 
                 uiManager.UpdateWeaponUI(quantityAmount);

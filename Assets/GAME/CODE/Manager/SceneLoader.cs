@@ -10,12 +10,8 @@ using System.Collections;
 // NOTE: Functionality changes with each build, refactor properly when consistent levels are present
 public enum SceneIndex
 {
-   MVPLevel = 1,
-   Nov4Level = 2,
-   CombatPure = 3,
-   PlatformingPure = 4,
-   PrototypeMenu = 5,
-   TestLevel = 6,
+   Level1 = 0,
+   PrototypeMenu = 1,
 }
 
 public class SceneLoader : MonoBehaviour

@@ -368,10 +368,10 @@ RectTransform:
   m_LocalScale: {x: 0.015380902, y: 0.015380902, z: 0.015380902}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 210480807578445668}
-  - {fileID: 7438632829447267903}
   - {fileID: 7300099199383375}
   - {fileID: 2793201755418177065}
+  - {fileID: 210480807578445668}
+  - {fileID: 7438632829447267903}
   - {fileID: 6561092605224073591}
   - {fileID: 132586319059421614}
   - {fileID: 398965006878859112}
@@ -768,7 +768,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 95.1}
+  m_AnchoredPosition: {x: 2.3, y: 82.8}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3542634066809984524
@@ -799,7 +799,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 62f0a03af0ece214fbcfd33580218146, type: 3}
+  m_Texture: {fileID: 2800000, guid: 51ea6e5f8ebc0d64697fc4c337371b3d, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -884,7 +884,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 2185ebb9418d7714f8a71525a7c86cc4, type: 3}
+  m_Texture: {fileID: 2800000, guid: 564e7cf85646dd94d922d5b072fb87d5, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -928,7 +928,7 @@ Transform:
   m_GameObject: {fileID: 8122123832483755591}
   serializedVersion: 2
   m_LocalRotation: {x: 0.5, y: -0.5, z: -0.5, w: 0.5}
-  m_LocalPosition: {x: 0, y: 0.15, z: 0.641}
+  m_LocalPosition: {x: 0, y: 0.5, z: 0.75}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
